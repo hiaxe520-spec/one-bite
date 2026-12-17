@@ -1,0 +1,6 @@
+interface:
+  display_name: "一步到胃 · One Bite"
+  short_description: "从实务记录和代表作中找出能照着学的招式，分清必要条件、可换元素和反例。"
+  default_prompt: "用 $one-bite 盘点中国大陆新人律师跟着师傅学的工作惯例，按环节列出交付件和边界，等我选一项再深入。"
+policy:
+  allow_implicit_invocation: true
